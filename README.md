@@ -11,7 +11,7 @@ Userscript Tampermonkey untuk menarik kode dan deskripsi ICD-10 dari halaman **S
 
 ## Cara Menggunakan
 
-1. Buka halaman SmartPlus Satset Rajal atau IGD (`http://192.168.3.16/smartplus/satusehat` atau `http://103.83.178.90:38/smartplus/satusehat`) dalam keadaan sudah login.
+1. Buka halaman SmartPlus Satset Rajal atau IGD (`http://192.168.3.16/smartplus/satusehat`) dalam keadaan sudah login.
 2. Klik tombol **Medrek ICD Matcher** di pojok kanan bawah.
 3. Seret atau pilih file Excel (`.xls` / `.xlsx`).
 4. Lihat **Preview Data** (`30 / 50 / 100 / Semua`) dan **Overview Analisa Data** (Status, Tipe, Dokter, ICD-10).
